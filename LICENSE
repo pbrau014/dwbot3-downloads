@@ -1,0 +1,24 @@
+DWBot End-User License Agreement
+First covered release: DWBot 0.1.16
+Publisher: Patrick Brault
+Copyright (c) 2026 Patrick Brault and the respective rights holders.
+
+1. Acceptance and scope
+This agreement covers official DWBot 0.1.16 installers and later releases expressly distributed with these terms. By selecting I Agree in setup, you accept these terms for that release. Different terms may govern separately licensed materials and earlier releases.
+
+2. Download, install and use
+The Publisher grants you a worldwide, royalty-free, non-exclusive license to download the official signed installers and install and use all enabled Organizer and Participant Reader features. This includes personal, community, organizational and commercial tournament use. You may keep reasonable installation and backup copies for your own use, use the supported browser Reader to serve your participants, and share the official download link. You retain any rights you hold in your tournament data, submissions and results. You may export and share those records through the supported features, subject to applicable law and third-party rights.
+
+3. Proprietary material
+The Publisher and other rights holders retain their respective rights. As to material licensed only under these terms, this agreement grants no right to reproduce or distribute the source outside the ordinary operation of DWBot, modify or translate that material, use it to develop another product, decompile or reverse engineer it, or repackage, sublicense or redistribute the installers or application. The Publisher may give separate written permission. These limits are subject to mandatory rights and the permissions in sections 2 and 4.
+
+4. Earlier grants, other licenses and statutory rights
+This agreement leaves intact Apache License 2.0 permissions already granted, including for earlier releases and code previously made available under those terms. The original text is provided in LICENSE-APACHE-2.0.txt. Third-party code, copyrights, notices, runtimes, and separately licensed assets keep their own terms. Those terms control for those materials, including applicable source, modification, redistribution and reverse-engineering rights. See THIRD-PARTY-NOTICES.md and the component notices. Any rights that applicable law makes non-waivable are preserved.
+
+5. Termination
+The Publisher may terminate this license following a material breach of these terms that you do not remedy within 30 days of written notice. On termination, stop using the proprietary software and remove its installed copies. You may retain your own event records. Sections concerning ownership, earlier grants, separately licensed materials, warranty and liability survive termination.
+
+6. Warranty and liability
+To the extent permitted by applicable law, the software is provided as is and implied warranties are disclaimed. To the extent permitted by applicable law, the Publisher is not liable for indirect or consequential loss from use of the software. Mandatory consumer protections and non-waivable liability remain in effect. If a term is unenforceable, the remaining terms continue to apply.
+
+The publisher's official download and release-information location is https://github.com/pbrau014/dwbot3-downloads/releases.
