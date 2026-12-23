@@ -64,5 +64,6 @@ The signed packages include the DWBot end-user terms and third-party notices. Ex
 
 The Admiralty series is the community and strategy collection behind YOLO tournaments. The First Election handbook tells the fleet’s history and describes its leadership. The Tactical Strategy dossier and Three-Class Playbook explain roles and coordinated play. The YOLO Chronicle, Rules and Tactics, and decision architecture documents follow the tournament from the Pilot through the Race and Grand YOLO. The Tournament Administration and Integrity dossier covers evidence and organizer responsibilities. Open **Documents and references → All docs** in the Organizer or Reader. Choose a PDF to download or an HTML edition to open in a new tab.
 
+A public project dedicated to Island Hugging and Capture Control: https://github.com/pbrau014/classTactics
 
 [Patrick_James_Brault_Portfolio_Complete.pdf](https://github.com/user-attachments/files/36738390/Patrick_James_Brault_Portfolio_Complete.pdf)
