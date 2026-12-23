@@ -5,6 +5,11 @@ Follow Boo from your invitation through battle submission and checking your scor
 
 https://github.com/user-attachments/assets/d853dfaf-b90f-4fe7-8e98-04871199fc3e
 
+**Four nights, one Cup · Complete tournament guide** (49:05)  
+Follow the Admiralty from tournament setup to final payouts. Jump to 35:57 for connection recovery, 40:39 for a score correction or 44:55 for the prize pool.
+
+https://github.com/user-attachments/assets/c2cccb2a-7e03-4728-b539-e392b16e0a65
+
 | Download the guides | Full HD video | English captions |
 |---|---|---|
 | Your first battle | [Participant guide · 4:54](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/dwbot3-participant-guide.mp4) | [SRT](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/dwbot3-participant-guide.srt) |
