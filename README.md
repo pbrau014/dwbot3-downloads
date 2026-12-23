@@ -1,21 +1,46 @@
 # DWBot3 0.1.16
 
-**Your first battle · Participant guide** (4:54)  
-Follow Boo from your invitation through battle submission and checking your score. Turn on sound for the narration.
+## The Road to Grand YOLO
 
-https://github.com/user-attachments/assets/d853dfaf-b90f-4fe7-8e98-04871199fc3e
+Follow the Admiralty through four nights of the North Atlantic Cruiser Cup. Start with Part 2 if you’re joining as a player, or Part 3 if you’re running a tournament. Turn on sound for the dialogue.
 
-**Four nights, one Cup · Complete tournament guide** (49:05)  
-Follow the Admiralty from tournament setup to final payouts. Jump to 35:57 for connection recovery, 40:39 for a score correction or 44:55 for the prize pool.
+**[Download the complete film in Full HD (1:43:09, 866 MB)](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/dwbot3-road-to-grand-yolo.mp4)** · [English captions for the complete film](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/dwbot3-road-to-grand-yolo.srt)
 
-https://github.com/user-attachments/assets/c2cccb2a-7e03-4728-b539-e392b16e0a65
+### Part 1 · Welcome to the Admiralty (7:16)
 
-| Download the guides | Full HD video | English captions |
-|---|---|---|
-| Your first battle | [Participant guide · 4:54](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/dwbot3-participant-guide.mp4) | [SRT](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/dwbot3-participant-guide.srt) |
-| Four nights, one Cup | [Complete tournament guide · 49:05](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/dwbot3-instructional-guide.mp4) | [SRT](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/dwbot3-instructional-guide.srt) |
+Why did the captain who made the winning shot possible stay home? Meet the crew and see how a scoring decision shapes the next tournament.
 
-The guides use a fictional tournament, AI voices and illustrative World of Warships replay footage. Save each SRT beside its matching video for subtitles.
+https://github.com/user-attachments/assets/ba080b72-7235-418b-afca-c1020bccea7a
+
+[Download Part 1](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/dwbot3-road-to-grand-yolo-part-1.mp4) · [English captions for Part 1](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/dwbot3-road-to-grand-yolo-part-1.srt)
+
+### Part 2 · Participant Guide (20:23)
+
+Join the Cup, confirm your assignment, submit battle evidence and check your receipt. See how to reconnect without sending a duplicate.
+
+https://github.com/user-attachments/assets/72dcb798-9a62-4a40-befd-168049b41b8b
+
+[Download Part 2](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/dwbot3-road-to-grand-yolo-part-2.mp4) · [English captions for Part 2](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/dwbot3-road-to-grand-yolo-part-2.srt)
+
+### Part 3 · Complete Tournament Guide (55:36)
+
+Build the rosters, schedule four nights and choose how players connect. Follow a disputed score from the original report through review, recalculation and updated standings.
+
+https://github.com/user-attachments/assets/465be667-0f50-478c-b974-1694f98e42bd
+
+[Download Part 3](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/dwbot3-road-to-grand-yolo-part-3.mp4) · [English captions for Part 3](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/dwbot3-road-to-grand-yolo-part-3.srt)
+
+### Part 4 · The Final Ledger (19:54)
+
+Compare performance metrics, see how class and tier coefficients change prize shares, and check the Grand YOLO calculation against the doubloon pool.
+
+https://github.com/user-attachments/assets/ab431840-eb13-4acf-b35f-1ac690345197
+
+[Download Part 4](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/dwbot3-road-to-grand-yolo-part-4.mp4) · [English captions for Part 4](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/dwbot3-road-to-grand-yolo-part-4.srt)
+
+For subtitles, download the matching MP4 and SRT files and keep them together with their original names. Each part’s captions start from its own beginning. Use the Full HD film for a closer look at controls and score tables.
+
+The film uses a fictional tournament, AI voices and illustrative World of Warships replay footage.
 
 DWBot3 helps World of Warships tournament organizers schedule games, review battle evidence, score results, and publish standings. Participants can check their schedule, send the evidence their event requires, and follow the organizer’s published results.
 
