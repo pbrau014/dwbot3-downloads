@@ -1,5 +1,16 @@
-
 # DWBot3 0.1.16
+
+**Your first battle · Participant guide** (4:54)  
+Follow Boo from your invitation through battle submission and checking your score. Turn on sound for the narration.
+
+https://github.com/user-attachments/assets/d853dfaf-b90f-4fe7-8e98-04871199fc3e
+
+| Download the guides | Full HD video | English captions |
+|---|---|---|
+| Your first battle | [Participant guide · 4:54](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/dwbot3-participant-guide.mp4) | [SRT](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/dwbot3-participant-guide.srt) |
+| Four nights, one Cup | [Complete tournament guide · 49:05](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/dwbot3-instructional-guide.mp4) | [SRT](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/dwbot3-instructional-guide.srt) |
+
+The guides use a fictional tournament, AI voices and illustrative World of Warships replay footage. Save each SRT beside its matching video for subtitles.
 
 DWBot3 helps World of Warships tournament organizers schedule games, review battle evidence, score results, and publish standings. Participants can check their schedule, send the evidence their event requires, and follow the organizer’s published results.
 
