@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Watch The Admiralty by Patrick James Brault. Eight illustrated films follow a fleet of friends from the first election to the far side of the solar system.">
+<title>The Admiralty • Eight films by Patrick James Brault</title>
+<link rel="stylesheet" href="screen.css">
+<link rel="icon" href="compass.svg" type="image/svg+xml">
+<script defer src="films.js"></script>
+<script defer src="cinema.js"></script>
+</head>
+<body>
+<header><nav aria-label="Film library"><a class="brand" href="#watch">⚓ &nbsp;THE ADMIRALTY</a><a href="#books">All books</a><a href="#downloads">Downloads</a><a class="repo" href="https://github.com/pbrau014/dwbot3-downloads">DWBot3 ↗</a></nav></header>
+<main>
+<section id="watch">
+<p class="kicker">AN ILLUSTRATED NOVELLA &nbsp; / &nbsp; PATRICK JAMES BRAULT</p>
+<h1>The Admiralty</h1>
+<p class="intro">Six friends set out to elect a leader for their fleet. By the time they return to the old harbor, a message between friends can take twelve years to arrive.</p>
+<div class="stage">
+ <div class="screen">
+ <div class="picture"><video id="player" controls playsinline preload="none" poster="cover-0.jpg" aria-label="Film player"></video><button class="play" id="start">▶ &nbsp;Play complete film</button></div>
+ <p id="problem" role="status" hidden></p>
+ <div class="toolbar"><button id="prev" aria-label="Previous film">←</button><button id="next" aria-label="Next film">→</button><button id="cc" aria-pressed="false">CC · English</button><label>Speed <select id="pace"><option value="0.8">0.8×</option><option value="0.9">0.9×</option><option value="1" selected>1×</option><option value="1.1">1.1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option></select></label></div>
+ <p class="kicker" id="now"></p><h2 id="title" aria-live="polite">Complete edition</h2><p id="summary"></p>
+ <div class="actions"><a id="mp4" class="gold">↓ Download MP4</a><a id="srt">English SRT</a><a id="tab" target="_blank" rel="noopener">Open in new tab ↗</a></div>
+ </div>
+ <aside><h2>Chapters</h2><p id="count"></p><ol id="chapters" aria-label="Chapters"></ol></aside>
+</div></section>
+<section id="books"><p class="kicker">THE COLLECTION &nbsp; / &nbsp; BOOKS I–VIII</p><h2>From the harbor to the stars</h2>
+<p>Choose a book or <a href="#watch" id="whole">watch the complete edition</a>. Each film opens with its own chapters.</p>
+<div id="shelf"></div></section>
+<section id="downloads"><p class="kicker">OFFLINE VIEWING</p><h2>Download the films</h2>
+<p>Choose the complete edition for the whole story in one 1080p file. The eight individual books use the original, higher bitrate. Save each English SRT file next to its matching MP4.</p>
+<div id="downloads-list"></div>
+<div class="actions"><button class="gold" id="all">↓ All eight books</button><button id="everything">↓ All nine films + captions</button><a id="captions">↓ English captions (.zip)</a><a id="sums">SHA-256 checksums</a></div>
+<p id="download-status" role="status">The eight books total 5.53 GB. With the complete edition, allow 7.6 GB. Allow multiple downloads if prompted, or use the individual links above.</p>
+<details id="master"><summary>Original complete film · 5.54 GB</summary>
+<p>For the full bitrate master, download all three parts. Each contains a section of the same file. Join them here in your browser, then save the resulting MP4 alongside the original captions. The parts stay on your device.</p>
+<div class="actions" id="parts"></div>
+<label for="files">Select all three downloaded parts</label> <input type="file" id="files" multiple>
+<p id="join" role="status"></p><a class="gold" id="save" hidden>↓ Save original film</a>
+</details>
+<noscript>Enable JavaScript to watch here or use the download links on GitHub.</noscript>
+<p><a href="https://github.com/pbrau014/dwbot3-downloads/releases/tag/admiralty-films-v1">Open all files on GitHub ↗</a></p>
+</section>
+<footer><p>Story by Patrick James Brault · The Admiralty, Books I–VIII</p><p>Illustrated adaptation with ChatGPT. Narration and character performances use synthetic voices from Azure Neural HD.</p><a href="#watch">Back to the player ↑</a></footer>
+</main></body></html>

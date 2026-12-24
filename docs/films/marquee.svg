@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 362" width="1200" height="362" role="img">
+<title>The Admiralty Full Feature Length Films - Including, the Admiralty Goes to Space</title>
+<defs>
+ <linearGradient id="night" x2="1" y2=".3"><stop stop-color="#0d3443"/><stop offset=".46" stop-color="#061926"/><stop offset="1" stop-color="#162446"/></linearGradient>
+ <linearGradient id="brass" x2="0" y2="1"><stop stop-color="#fff7ce"/><stop offset=".5" stop-color="#ffd26a"/><stop offset="1" stop-color="#ef9937"/></linearGradient>
+ <radialGradient id="sea"><stop stop-color="#1b949b" stop-opacity=".64"/><stop offset="1" stop-color="#093944" stop-opacity="0"/></radialGradient>
+ <g id="a" fill="url(#brass)" stroke="#ffe6a7" stroke-width="1.6" stroke-linejoin="round"><path d="M-85 -10H-38L-44 -29 0 0 -44 29 -38 10H-85L-74 0Z"/><path d="M-106 -10H-95L-85 0 -95 10H-106L-96 0Z"/></g>
+ <path id="s" fill="#fff2be" d="M0 -9 2 -2 8 0 2 2 0 9 -2 2 -8 0 -2 -2Z"/>
+ <pattern id="p" width="137" height="79" patternUnits="userSpaceOnUse"><g fill="#bff7f7"><circle cx="15" cy="23" r="1.4"/><circle cx="55" cy="4" r=".8"/><circle cx="31" cy="71" r="1"/><circle cx="88" cy="50" r="1.2"/><circle cx="125" cy="14" r=".8"/></g></pattern>
+</defs>
+<rect width="1200" height="362" rx="18" fill="url(#night)"/><ellipse cx="560" cy="352" rx="750" ry="190" fill="url(#sea)"/>
+<rect x="8" y="8" width="1184" height="346" rx="14" fill="url(#p)" stroke="#edc67b" stroke-width="3"/>
+<rect x="15" y="15" width="1170" height="332" rx="10" fill="none" stroke="#67b6b7"/>
+<g fill="none" stroke="#6db9bf" opacity=".45">
+<path d="M18 260Q513 380 935 84T1182 34 M18 285Q580 424 1179 86 M18 313Q561 442 1182 134"/>
+<circle cx="1016" cy="202" r="126"/><ellipse cx="1016" cy="202" rx="168" ry="28" transform="rotate(-32 1016 202)"/>
+<circle cx="170" cy="182" r="131"/><circle cx="170" cy="182" r="110" stroke-dasharray="2 12"/>
+</g>
+<g opacity=".92"><use xlink:href="#s" x="208" y="70"/><use xlink:href="#s" x="955" y="60"/><use xlink:href="#s" x="899" y="270"/><use xlink:href="#s" x="285" y="252"/><use xlink:href="#s" x="1090" y="122"/></g>
+<g><use xlink:href="#a" transform="translate(168 178) scale(1.24)"/><use xlink:href="#a" transform="translate(1032 178) rotate(180) scale(1.24)"/>
+<use xlink:href="#a" transform="translate(155 115) rotate(36) scale(1.2)"/><use xlink:href="#a" transform="translate(1045 115) rotate(144) scale(1.2)"/>
+<use xlink:href="#a" transform="translate(155 247) rotate(-36) scale(1.2)"/><use xlink:href="#a" transform="translate(1045 247) rotate(216) scale(1.2)"/>
+<use xlink:href="#a" transform="translate(600 80) rotate(90) scale(.55)"/><use xlink:href="#a" transform="translate(600 286) rotate(-90) scale(.55)"/></g>
+<g font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle">
+<text x="390" y="62" fill="#baf3fa" font-size="21" letter-spacing="5">EIGHT BOOKS</text>
+<text x="810" y="62" fill="#baf3fa" font-size="21" letter-spacing="5">ONE VOYAGE</text>
+<text x="600" y="148" fill="#fff8de" font-size="83" font-family="Georgia,serif" letter-spacing="2">THE ADMIRALTY</text>
+<text x="600" y="204" fill="url(#brass)" font-size="40" letter-spacing="3">FULL FEATURE LENGTH FILMS</text>
+<text x="600" y="254" fill="#fff8de" font-size="36" font-family="Georgia,serif" font-style="italic">Including, the Admiralty Goes to Space</text>
+<path fill="#ffc45f" d="M228 288h293v44H228z"/><path fill="#051a2a" d="m253 298 18 12-18 12Z"/><text x="391" y="318" fill="#051a2a" font-size="22" letter-spacing="2">WATCH NOW</text>
+<path fill="#ffc45f" d="M679 288h293v44H679z"/><path stroke="#051a2a" stroke-width="4" fill="none" d="M712 296v20m-9-9 9 9 9-9m-20 17h22"/><text x="842" y="318" fill="#051a2a" font-size="22" letter-spacing="2">DOWNLOAD</text>
+</g></svg>
