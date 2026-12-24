@@ -7,8 +7,8 @@
 <title>The Admiralty • Eight films by Patrick James Brault</title>
 <link rel="stylesheet" href="screen.css">
 <link rel="icon" href="compass.svg" type="image/svg+xml">
-<script defer src="films.js"></script>
-<script defer src="cinema.js"></script>
+<script defer src="films.js?v=finale"></script>
+<script defer src="cinema.js?v=finale"></script>
 </head>
 <body>
 <header><nav aria-label="Film library"><a class="brand" href="#watch">⚓ &nbsp;THE ADMIRALTY</a><a href="#books">All books</a><a href="#downloads">Downloads</a><a class="repo" href="https://github.com/pbrau014/dwbot3-downloads">DWBot3 ↗</a></nav></header>
@@ -23,20 +23,20 @@
  <p id="problem" role="status" hidden></p>
  <div class="toolbar"><button id="prev" aria-label="Previous film">←</button><button id="next" aria-label="Next film">→</button><button id="cc" aria-pressed="false">CC · English</button><label>Speed <select id="pace"><option value="0.8">0.8×</option><option value="0.9">0.9×</option><option value="1" selected>1×</option><option value="1.1">1.1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option></select></label></div>
  <p class="kicker" id="now"></p><h2 id="title" aria-live="polite">Complete edition</h2><p id="summary"></p>
- <div class="actions"><a id="mp4" class="gold">↓ Download MP4</a><a id="srt">English SRT</a><a id="tab" target="_blank" rel="noopener">Open in new tab ↗</a></div>
+ <div class="actions"><a id="mp4" class="gold">↓ Download MP4</a><a id="srt">English SRT</a><button id="credits" type="button">▶ Dance credits</button><a id="tab" target="_blank" rel="noopener">Open in new tab ↗</a></div>
  </div>
  <aside><h2>Chapters</h2><p id="count"></p><ol id="chapters" aria-label="Chapters"></ol></aside>
 </div></section>
 <section id="books"><p class="kicker">THE COLLECTION &nbsp; / &nbsp; BOOKS I–VIII</p><h2>From the harbor to the stars</h2>
-<p>Choose a book or <a href="#watch" id="whole">watch the complete edition</a>. Each film opens with its own chapters.</p>
+<p>Choose a book or <a href="#watch" id="whole">watch the complete edition</a>. Each film opens with its own chapters. The dance credits appear only in the complete edition.</p>
 <div id="shelf"></div></section>
 <section id="downloads"><p class="kicker">OFFLINE VIEWING</p><h2>Download the films</h2>
-<p>Choose the complete edition for the whole story in one 1080p file. The eight individual books use the original, higher bitrate. Save each English SRT file next to its matching MP4.</p>
+<p>The complete edition includes the dance credits in one 1080p MP4. English captions cover the story and identify the closing music. The eight individual books use the original, higher bitrate. Save each English SRT file next to its matching MP4.</p>
 <div id="downloads-list"></div>
 <div class="actions"><button class="gold" id="all">↓ All eight books</button><button id="everything">↓ All nine films + captions</button><a id="captions">↓ English captions (.zip)</a><a id="sums">SHA-256 checksums</a></div>
-<p id="download-status" role="status">The eight books total 5.53 GB. With the complete edition, allow 7.6 GB. Allow multiple downloads if prompted, or use the individual links above.</p>
-<details id="master"><summary>Original complete film · 5.54 GB</summary>
-<p>For the full bitrate master, download all three parts. Each contains a section of the same file. Join them here in your browser, then save the resulting MP4 alongside the original captions. The parts stay on your device.</p>
+<p id="download-status" role="status">The eight books total 5.53 GB. With the complete edition, allow 7.7 GB. Allow multiple downloads if prompted, or use the individual links above.</p>
+<details id="master"><summary>Full-quality complete film · 6.38 GB</summary>
+<p>For the full-quality edition with the new ending, download all three parts. Use a fresh set if you saved the earlier film. Each contains a section of the same file. Join them here in your browser, then save the resulting MP4 alongside the original captions. The parts stay on your device.</p>
 <div class="actions" id="parts"></div>
 <label for="files">Select all three downloaded parts</label> <input type="file" id="files" multiple>
 <p id="join" role="status"></p><a class="gold" id="save" hidden>↓ Save original film</a>
@@ -44,5 +44,5 @@
 <noscript>Enable JavaScript to watch here or use the download links on GitHub.</noscript>
 <p><a href="https://github.com/pbrau014/dwbot3-downloads/releases/tag/admiralty-films-v1">Open all files on GitHub ↗</a></p>
 </section>
-<footer><p>Story by Patrick James Brault · The Admiralty, Books I–VIII</p><p>Illustrated adaptation with ChatGPT. Narration and character performances use synthetic voices from Azure Neural HD.</p><a href="#watch">Back to the player ↑</a></footer>
+<footer><p>Story by Patrick James Brault · The Admiralty, Books I–VIII</p><p>Illustrated adaptation with ChatGPT. Narration and character performances use synthetic voices from Azure Neural HD. Dance music created with Sound. Closing vocal “Shooting at the Sky”.</p><a href="#watch">Back to the player ↑</a></footer>
 </main></body></html>

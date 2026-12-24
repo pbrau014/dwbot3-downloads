@@ -43,22 +43,25 @@ function highlight(){
   if(rb.top<rl.top||rb.bottom>rl.bottom)box.scrollTop+=rb.top-rl.top-10
  }
 }
+let showingCredits=false;
 function syncUrl(){
  const u=new URL(location.href);u.searchParams.set('film',names[selected]);u.hash='watch';
+ if(showingCredits)u.searchParams.set('start','credits');else u.searchParams.delete('start');
  $('#tab').href=u.href;return u
 }
-function select(i,fromClick=false){
+function select(i,fromClick=false,credits=false){
+ showingCredits=i===0&&credits;$('#credits').hidden=i!==0;
  if(i<0||i>8)return;
  const f=films[i];selected=i;cur=-1;video.pause();warn('');
  video.replaceChildren();video.poster='cover-'+i+'.jpg';
- video.src=root+f.base+'.mp4';video.setAttribute('aria-label',title(i));
+ video.src=root+f.base+'.mp4'+(i===0?'?edition=finale':'');video.setAttribute('aria-label',title(i));
  track=make('track');track.kind='captions';track.srclang='en';track.label='English';
- track.src='captions-'+i+'.vtt';track.onerror=()=>warn('The English caption track could not load. The SRT download is available below.');
- video.append(track);video.load();applySpeed();applyCC();
- start.textContent=i?'▶  Play Book '+f.roman:'▶  Play complete film';start.hidden=false;
+ track.src='captions-'+i+'.vtt'+(i===0?'?edition=finale':'');track.onerror=()=>warn('The English caption track could not load. The SRT download is available below.');
+ video.append(track);video.load();if(showingCredits)video.currentTime=f.toc[77].at;applySpeed();applyCC();
+ start.textContent=i?'▶  Play Book '+f.roman:showingCredits?'▶  Play dance credits':'▶  Play complete film';start.hidden=false;
  $('#title').textContent=title(i);$('#summary').textContent=f.summary;
  $('#now').textContent=(i?'BOOK '+f.roman:'BOOKS I–VIII')+'   /   '+clock(f.time)+'   /   1080p';
- $('#count').textContent=f.toc.length+' chapters  ·  '+clock(f.time);
+ $('#count').textContent=(i?f.toc.length+' chapters':'77 chapters + closing credits')+'  ·  '+clock(f.time);
  $('#prev').disabled=i===0;$('#next').disabled=i===8;
  $('#mp4').href=root+f.base+'.mp4';$('#mp4').textContent='↓ MP4 · '+fileSize(f.size);$('#srt').href=root+f.base+'.srt';
  const nav=$('#chapters');nav.replaceChildren();nav.scrollTop=0;
@@ -76,6 +79,7 @@ function select(i,fromClick=false){
  if(fromClick){history.pushState({},'',u);video.scrollIntoView({block:'center'});start.focus({preventScroll:true});play()}
 }
 $('#prev').onclick=()=>select(selected-1,true);$('#next').onclick=()=>select(selected+1,true);
+$('#credits').onclick=()=>chapterButtons[77].click();
 $('#whole').onclick=e=>{e.preventDefault();select(0,true)};
 films.forEach((f,i)=>{
  if(i){
@@ -129,7 +133,7 @@ files.onchange=async()=>{
  }catch(e){msg.textContent=e.message}
  finally{files.disabled=false}
 };
-function fromUrl(){const id=Math.max(0,names.indexOf(new URL(location.href).searchParams.get('film')));if(id!==selected)select(id)}
+function fromUrl(){const qs=new URL(location.href).searchParams,id=Math.max(0,names.indexOf(qs.get('film')));const end=id===0&&qs.get('start')==='credits';if(id!==selected||end!==showingCredits)select(id,false,end)}
 window.addEventListener('popstate',fromUrl);
 video.ontimeupdate=highlight;fromUrl();
 

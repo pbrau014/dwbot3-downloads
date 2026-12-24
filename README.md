@@ -118,8 +118,9 @@ A public project dedicated to Island Hugging and Capture Control: https://github
 <h1 align="center"><a href="https://pbrau014.github.io/dwbot3-downloads/films/">The Admiralty Full Feature Length Films - Including, the Admiralty Goes to Space</a></h1>
 
 <p align="center">
-  <b>⚓ Eight books &nbsp; · &nbsp; 77 chapters &nbsp; · &nbsp; English captions &nbsp; · &nbsp; Full HD ✦</b><br>
-  <a href="https://pbrau014.github.io/dwbot3-downloads/films/">▶ Watch the complete film</a> &nbsp; • &nbsp;
+  <b>⚓ Eight books &nbsp; · &nbsp; 77 chapters + dance credits &nbsp; · &nbsp; English captions &nbsp; · &nbsp; Full HD ✦</b><br>
+  <a href="https://pbrau014.github.io/dwbot3-downloads/films/">▶ Watch the complete film · 6:32:30</a> &nbsp; • &nbsp;
+  <a href="https://pbrau014.github.io/dwbot3-downloads/films/?film=complete&amp;start=credits#watch">Jump to the dance credits</a> &nbsp; • &nbsp;
   <a href="https://pbrau014.github.io/dwbot3-downloads/films/#books">Browse the eight books</a> &nbsp; • &nbsp;
   <a href="https://pbrau014.github.io/dwbot3-downloads/films/#downloads">↓ Download films and captions</a>
 </p>
