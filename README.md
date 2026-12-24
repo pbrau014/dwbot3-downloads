@@ -108,3 +108,18 @@ The Admiralty series is the community and strategy collection behind YOLO tourna
 A public project dedicated to Island Hugging and Capture Control: https://github.com/pbrau014/classTactics
 
 [Patrick_James_Brault_Portfolio_Complete.pdf](https://github.com/user-attachments/files/36738390/Patrick_James_Brault_Portfolio_Complete.pdf)
+
+---
+
+<p align="center">
+  <a href="https://pbrau014.github.io/dwbot3-downloads/films/"><img src="./docs/films/marquee.svg" width="100%" alt="The Admiralty Full Feature Length Films - Including, the Admiralty Goes to Space"></a>
+</p>
+
+<h1 align="center"><a href="https://pbrau014.github.io/dwbot3-downloads/films/">The Admiralty Full Feature Length Films - Including, the Admiralty Goes to Space</a></h1>
+
+<p align="center">
+  <b>⚓ Eight books &nbsp; · &nbsp; 77 chapters &nbsp; · &nbsp; English captions &nbsp; · &nbsp; Full HD ✦</b><br>
+  <a href="https://pbrau014.github.io/dwbot3-downloads/films/">▶ Watch the complete film</a> &nbsp; • &nbsp;
+  <a href="https://pbrau014.github.io/dwbot3-downloads/films/#books">Browse the eight books</a> &nbsp; • &nbsp;
+  <a href="https://pbrau014.github.io/dwbot3-downloads/films/#downloads">↓ Download films and captions</a>
+</p>
