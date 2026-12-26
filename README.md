@@ -23,6 +23,12 @@ Organizers can start offline. To let participants connect remotely, complete the
 
 Open **Documents and references** from the application to download PDFs or open the Admiralty HTML editions in a new tab. The Organizer Manual is available only to organizers. Participants can open their manual from either Reader. Installed materials are available offline. A browser connecting to an organizer needs a working connection.
 
+## Moving from DWBot2
+
+The old **dwbot** listing (DWBot2) is [unavailable to new customers](https://learn.microsoft.com/en-us/windows/apps/publish/publish-your-app/remove-an-app-and-add-on). Existing installations can still run. **DWBot3 Organizer** is a separate Store app. Installing it does not automatically upgrade DWBot2 or transfer its tournament history.
+
+Finish any active DWBot2 event first. Save and check your backups and exports, and keep the old installation available until you have verified everything you need. For your next event, [install DWBot3 Organizer](https://apps.microsoft.com/store/detail/XPDF7KZ0HWH331) and set up the event there. Keep DWBot2 databases separate from DWBot3.
+
 ## Standalone Windows downloads
 
 Use Windows 11 x64 build 22000 or later. For a new Organizer installation, start with the **[Microsoft Store](https://apps.microsoft.com/store/detail/XPDF7KZ0HWH331)**. Choose one Organizer installation method on each PC.
@@ -45,6 +51,12 @@ The Organizer needs compatible local game data for verified ship mapping. The in
 ### Updating an installation
 
 Back up your tournament or Reader data before changing installations. Close the app and keep the previous installer if you used a direct download. For the Store edition, use [the Organizer listing](https://apps.microsoft.com/store/detail/XPDF7KZ0HWH331). For the standalone edition, use the signed installer for your role from [Releases](https://github.com/pbrau014/dwbot3-downloads/releases). A matching version number alone does not identify an installer.
+
+### Switching between the two DWBot3 Organizer installers
+
+1. Between events, stop the Organizer and verify a backup outside its managed folders. Keep a copy of the previous installer if you used a direct download.
+2. Remove the previous Organizer in **Settings → Apps → Installed apps**. If the standalone uninstaller asks to remove local data and backups, choose **No**. Removing the Store edition keeps those files. Check with other Windows users before removing a computer-wide installation.
+3. Install one edition, then open it from the same Windows account. Verify your events, standings and backup history before accepting new submissions. If anything is missing, stop and keep your backup intact. Check the [data locations](PRIVACY.md#information-dwbot-stores) before attempting recovery.
 
 Signed event updates refresh tournament information only. GitHub's automatic source archives contain the distribution documents. Choose the Store listing or a signed Windows installer to run DWBot3.
 
