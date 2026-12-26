@@ -1,4 +1,52 @@
-# DWBot3 0.1.16
+# DWBot3 · Tournament Organizer and Participant Reader
+
+## [Get DWBot3 Organizer from the Microsoft Store ↗](https://apps.microsoft.com/store/detail/XPDF7KZ0HWH331)
+
+**Windows 11 x64 · Version 0.1.16** · Store ID `XPDF7KZ0HWH331`
+
+Run a World of Warships tournament from the first roster to the final standings. Schedule games, review battle evidence, calculate scores and publish results for your players.
+
+**Playing in a tournament?** Open the event link your organizer sent you. You can join in your browser without installing the Organizer.
+
+[Participant Manual (PDF)](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/DWBOT_Participant_Manual.pdf) · [Watch the guides](#the-road-to-grand-yolo) · [Other downloads](#standalone-windows-downloads)
+
+## Get started
+
+| Your role | First steps |
+|---|---|
+| Tournament organizer | [Install DWBot3 Organizer](https://apps.microsoft.com/store/detail/XPDF7KZ0HWH331), then open **DWBot3 Organizer** from Start. Open **Documents and references** for the Organizer Manual. |
+| Participant with an event link | Open the link in your browser. Follow the invitation or request access if registration is open. |
+| Participant with a Windows event profile | [Install Participant Reader](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/DWBOT3-Reader-Win11-Setup-0.1.16.exe) and add the profile under **Your tournaments**. |
+| Tournament background and tactics | [Find the Admiralty series](#about-the-admiralty) |
+
+Organizers can start offline. To let participants connect remotely, complete the Reader connection checks using Tailscale Funnel. Keep the Organizer running while participants connect. Discord features require a configured bot and channel permissions.
+
+Open **Documents and references** from the application to download PDFs or open the Admiralty HTML editions in a new tab. The Organizer Manual is available only to organizers. Participants can open their manual from either Reader. Installed materials are available offline. A browser connecting to an organizer needs a working connection.
+
+## Standalone Windows downloads
+
+Use Windows 11 x64 build 22000 or later. For a new Organizer installation, start with the **[Microsoft Store](https://apps.microsoft.com/store/detail/XPDF7KZ0HWH331)**. Choose one Organizer installation method on each PC.
+
+- [Organizer for Windows · standalone EXE](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/DWBOT-Setup-0.1.16-x64.exe) for organizers who need the direct download.
+- [Participant Reader for Windows · standalone EXE](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/DWBOT3-Reader-Win11-Setup-0.1.16.exe) for participants who want the installed Reader.
+
+For a downloaded EXE, open **Properties → Digital Signatures** and verify that Windows reports a valid signature for Patrick Brault. Compare its SHA-256 with the [GitHub installer checksums](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/SHA256SUMS.txt). Stop if either check fails. These checksums apply to the GitHub files. The Microsoft Store distributes a separate MSI.
+
+[Release notes](https://github.com/pbrau014/dwbot3-downloads/releases/tag/v0.1.16) · [Store license](LICENSE) · [Original GitHub installer terms](https://github.com/pbrau014/dwbot3-downloads/blob/15d52c859c5ec3eba3c4359a62c098e2a60e4069/LICENSE) · [Privacy](PRIVACY.md) · [Third-party materials](COMPONENTS.md)
+
+### Starting the installed Reader
+
+On Windows, press **Windows + R**, enter `%LOCALAPPDATA%\Programs\DWBOT Reader` and open **Start-DWBOT-Participant.cmd**. Your browser opens the local Reader. Add your organizer’s event profile under **Your tournaments**. A browser invitation works without the Windows installation.
+
+### Before relying on replay results
+
+The Organizer needs compatible local game data for verified ship mapping. The installer omits the game catalog. Use an authorized reference set matching the replay build. For example, for build 13533378, put `ships.manifest.json`, `battle-results-constants.source.json` and `battle-results-constants.provenance.json` under `%LOCALAPPDATA%\DWBOT3\data\game-data\13533378`. If you set `DWBOT_GAME_DATA_ROOT`, point it to the parent of the build folder. Restart the Organizer and check readiness with a matching replay before the tournament. File names alone do not establish compatibility. Keep unverified results out of scoring.
+
+### Updating an installation
+
+Back up your tournament or Reader data before changing installations. Close the app and keep the previous installer if you used a direct download. For the Store edition, use [the Organizer listing](https://apps.microsoft.com/store/detail/XPDF7KZ0HWH331). For the standalone edition, use the signed installer for your role from [Releases](https://github.com/pbrau014/dwbot3-downloads/releases). A matching version number alone does not identify an installer.
+
+Signed event updates refresh tournament information only. GitHub's automatic source archives contain the distribution documents. Choose the Store listing or a signed Windows installer to run DWBot3.
 
 ## The Road to Grand YOLO
 
@@ -41,40 +89,6 @@ https://github.com/user-attachments/assets/ab431840-eb13-4acf-b35f-1ac690345197
 For subtitles, download the matching MP4 and SRT files and keep them together with their original names. Each part’s captions start from its own beginning. Use the Full HD film for a closer look at controls and score tables.
 
 The film uses a fictional tournament, AI voices and illustrative World of Warships replay footage.
-
-DWBot3 helps World of Warships tournament organizers schedule games, review battle evidence, score results, and publish standings. Participants can check their schedule, send the evidence their event requires, and follow the organizer’s published results.
-
-| Choose your role | Start here |
-|---|---|
-| Tournament organizer | [Download Organizer for Windows 11 x64](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/DWBOT-Setup-0.1.16-x64.exe). Open **Documents and references** inside the Organizer for the Organizer Manual. |
-| Participant using a browser | Open the event link your organizer sent you. No installation is required. |
-| Participant using the Windows app | [Download Participant Reader for Windows 11 x64](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/DWBOT3-Reader-Win11-Setup-0.1.16.exe) |
-| Participant instructions | [Download the Participant Manual (PDF)](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/DWBOT_Participant_Manual.pdf) |
-| Tournament background and tactics | [Find the Admiralty series](#about-the-admiralty) |
-
-[Installer checksums](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/SHA256SUMS.txt) · [Release notes](https://github.com/pbrau014/dwbot3-downloads/releases/tag/v0.1.16) · [License](LICENSE) · [Privacy](PRIVACY.md) · [Third-party materials](COMPONENTS.md)
-
-## Getting started
-
-Use Windows 11 x64 build 22000 or later for either installer. Before you run the installer, right-click it and open **Properties → Digital Signatures**. Select the signature, open **Details** and check that Windows reports a valid signature for Patrick Brault. In PowerShell, run `Get-FileHash -Algorithm SHA256` followed by a space and the quoted path to the downloaded file. Compare the result with the matching filename in the checksums. Stop if either check fails. Read the license and install for your Windows account. For a browser-only participant, use the tournament link you receive from the organizer.
-
-Organizers can start offline. To let participants connect remotely, complete the Reader connection checks using Tailscale Funnel. Keep the Organizer running while participants connect. Discord features require a configured bot and channel permissions.
-
-Open **Documents and references** from the application to download PDFs or open the Admiralty HTML editions in a new tab. The Organizer Manual is available only to organizers. Participants can open their manual from either Reader. Installed materials are available offline. A browser connecting to an organizer needs a working connection.
-
-### Starting the installed Reader
-
-On Windows, press **Windows + R**, enter `%LOCALAPPDATA%\Programs\DWBOT Reader` and open **Start-DWBOT-Participant.cmd**. Your browser opens the local Reader. Add your organizer’s event profile under **Your tournaments**. A browser invitation works without the Windows installation.
-
-### Before relying on replay results
-
-The Organizer needs compatible local game data for verified ship mapping. The installer omits the game catalog. Use an authorized reference set matching the replay build. For example, for build 13533378, put `ships.manifest.json`, `battle-results-constants.source.json` and `battle-results-constants.provenance.json` under `%LOCALAPPDATA%\DWBOT3\data\game-data\13533378`. If you set `DWBOT_GAME_DATA_ROOT`, point it to the parent of the build folder. Restart the Organizer and check readiness with a matching replay before the tournament. File names alone do not establish compatibility. Keep unverified results out of scoring.
-
-### Updating an installation
-
-Older releases that check the former development repository may no longer find updates. Back up your event and Reader data, keep the previous installer, close the app and install the current signed version for your role from [Releases](https://github.com/pbrau014/dwbot3-downloads/releases). If you used an earlier preview with the same version, compare the installer checksum. A version check alone cannot distinguish those builds.
-
-The Organizer checks for newer releases. Use the Windows installer to update the standalone Reader. Signed event updates refresh tournament information only. GitHub’s automatic source downloads contain the distribution documents. For installation, choose the signed **.exe** for your role.
 
 ## What organizers can do
 
