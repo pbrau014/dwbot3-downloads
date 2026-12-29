@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 362" width="1200" height="362" role="img">
-<title>The Admiralty Full Feature Length Films - Including, the Admiralty Goes to Space</title>
+<title>The Admiralty · Eight books in one film</title>
 <defs>
  <linearGradient id="night" x2="1" y2=".3"><stop stop-color="#0d3443"/><stop offset=".46" stop-color="#061926"/><stop offset="1" stop-color="#162446"/></linearGradient>
  <linearGradient id="brass" x2="0" y2="1"><stop stop-color="#fff7ce"/><stop offset=".5" stop-color="#ffd26a"/><stop offset="1" stop-color="#ef9937"/></linearGradient>
@@ -25,8 +25,8 @@
 <text x="390" y="62" fill="#baf3fa" font-size="21" letter-spacing="5">EIGHT BOOKS</text>
 <text x="810" y="62" fill="#baf3fa" font-size="21" letter-spacing="5">ONE VOYAGE</text>
 <text x="600" y="148" fill="#fff8de" font-size="83" font-family="Georgia,serif" letter-spacing="2">THE ADMIRALTY</text>
-<text x="600" y="204" fill="url(#brass)" font-size="40" letter-spacing="3">FULL FEATURE LENGTH FILMS</text>
-<text x="600" y="254" fill="#fff8de" font-size="36" font-family="Georgia,serif" font-style="italic">Including, the Admiralty Goes to Space</text>
+<text x="600" y="204" fill="url(#brass)" font-size="40" letter-spacing="3">THE COMPLETE FILM</text>
+<text x="600" y="254" fill="#fff8de" font-size="36" font-family="Georgia,serif" font-style="italic">From the harbor to the stars</text>
 <path fill="#ffc45f" d="M228 288h293v44H228z"/><path fill="#051a2a" d="m253 298 18 12-18 12Z"/><text x="391" y="318" fill="#051a2a" font-size="22" letter-spacing="2">WATCH NOW</text>
-<path fill="#ffc45f" d="M679 288h293v44H679z"/><path stroke="#051a2a" stroke-width="4" fill="none" d="M712 296v20m-9-9 9 9 9-9m-20 17h22"/><text x="842" y="318" fill="#051a2a" font-size="22" letter-spacing="2">DOWNLOAD</text>
+<path fill="#ffc45f" d="M679 288h293v44H679z"/><circle cx="713" cy="310" r="13" stroke="#051a2a" stroke-width="3" fill="none"/><path d="M713 301v9l7 4" fill="none" stroke="#051a2a" stroke-width="3"/><text x="842" y="318" fill="#051a2a" font-size="22" letter-spacing="2">06:28:30</text>
 </g></svg>

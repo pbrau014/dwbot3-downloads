@@ -138,15 +138,18 @@ A public project dedicated to Island Hugging and Capture Control: https://github
 ---
 
 <p align="center">
-  <a href="https://pbrau014.github.io/dwbot3-downloads/films/"><img src="./docs/films/marquee.svg" width="100%" alt="The Admiralty Full Feature Length Films - Including, the Admiralty Goes to Space"></a>
+  <a href="https://pbrau014.github.io/dwbot3-downloads/films/"><img src="./docs/films/marquee.svg" width="100%" alt="Watch The Admiralty, all eight books in one film"></a>
 </p>
 
-<h1 align="center"><a href="https://pbrau014.github.io/dwbot3-downloads/films/">The Admiralty Full Feature Length Films - Including, the Admiralty Goes to Space</a></h1>
+<h1 align="center"><a href="https://pbrau014.github.io/dwbot3-downloads/films/">The Admiralty · The Complete Film</a></h1>
 
 <p align="center">
-  <b>⚓ Eight books &nbsp; · &nbsp; 77 chapters + dance credits &nbsp; · &nbsp; English captions &nbsp; · &nbsp; Full HD ✦</b><br>
-  <a href="https://pbrau014.github.io/dwbot3-downloads/films/">▶ Watch the complete film · 6:32:30</a> &nbsp; • &nbsp;
+  <b>Eight books &nbsp; · &nbsp; 77 story chapters &nbsp; · &nbsp; English captions &nbsp; · &nbsp; Full HD download</b><br>
+  <a href="https://pbrau014.github.io/dwbot3-downloads/films/">▶ Watch the complete film · 6:28:30</a> &nbsp; • &nbsp;
   <a href="https://pbrau014.github.io/dwbot3-downloads/films/?film=complete&amp;start=credits#watch">Jump to the dance credits</a> &nbsp; • &nbsp;
-  <a href="https://pbrau014.github.io/dwbot3-downloads/films/#books">Browse the eight books</a> &nbsp; • &nbsp;
-  <a href="https://pbrau014.github.io/dwbot3-downloads/films/#downloads">↓ Download films and captions</a>
+  <a href="https://pbrau014.github.io/dwbot3-downloads/films/#books">Browse the eight books</a><br>
+  <a href="https://pbrau014.github.io/dwbot3-downloads/films/#downloads">Download films and captions</a> &nbsp; • &nbsp;
+  <a href="https://github.com/pbrau014/dwbot3-downloads/releases/download/admiralty-eight-books-20261228/The-Admiralty-Eight-Books-Web.mp4">720p MP4</a> &nbsp; • &nbsp;
+  <a href="https://github.com/pbrau014/dwbot3-downloads/releases/tag/admiralty-eight-books-20261228">Full-quality edition on GitHub</a><br>
+  <em>The closing vocal contains explicit language.</em>
 </p>
