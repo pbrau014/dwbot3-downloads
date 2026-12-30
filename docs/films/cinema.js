@@ -9,7 +9,7 @@ function make(tag,cls,txt){
 }
 function clock(s){return [Math.floor(s/3600),Math.floor(s/60)%60,Math.floor(s)%60].map(n=>('0'+n).slice(-2)).join(':')}
 function fileSize(n){return n>=1e9?(n/1e9).toFixed(2)+' GB':(n/1e6).toFixed(0)+' MB'}
-function title(i){return i?'Book '+films[i].roman+' · '+films[i].title:'Complete edition'}
+function title(i){return i?'Book '+films[i].roman+' · '+films[i].title:'Round Three'}
 function asset(n,txt,i=0){const a=make('a','',txt);a.href=(i?earlier:root)+n;return a}
 function captionStatus(){cc.setAttribute('aria-pressed',String(captions));cc.title=captions?'Turn English captions off':'Turn English captions on'}
 function applyCC(){
@@ -128,7 +128,7 @@ films.forEach((f,i)=>{
   b.append(img,info);b.onclick=()=>select(i,true);$('#shelf').append(b)
  }
  const row=make('div','row'),t=make('div'),links=make('div','links');
- t.append(make('b','',i?f.roman:'I–VIII'),i?f.title:'Complete edition');
+ t.append(make('b','',i?f.roman:'I–VIII'),i?f.title:'Round Three');
  const m=asset(f.base+'.mp4','↓ MP4 · '+fileSize(f.size),i);m.id='book-'+i;
  const c=asset(f.base+'.srt','↓ SRT',i);m.setAttribute('aria-label',title(i)+' MP4');c.setAttribute('aria-label',title(i)+' captions');
  links.append(m,c);row.append(t,links);$('#downloads-list').append(row)
