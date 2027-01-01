@@ -30,6 +30,10 @@ button,select,.actions a,#save{font:600 1rem/1.28 system-ui,sans-serif;border:1p
 .toolbar,.actions,.links{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 .toolbar{margin:10px 0 22px}
 .toolbar label{margin-left:auto;color:var(--mute)}
+.toolbar label+label{margin-left:0}
+#cc{max-width:10.5em}
+#parts{margin:1em 0}
+#parts a{font-size:.92rem}
 .toolbar button,select{padding:.55em .8em;min-height:44px}
 button:disabled{cursor:default;opacity:.45}
 button[aria-pressed=true],.actions .gold,#save{background:var(--gold);color:#07151d;border-color:var(--gold)}
