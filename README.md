@@ -36,4 +36,19 @@ In **DWBot3 Organizer**, open **Documents and references → Organizer Manual**.
 
 ---
 
-**[Watch The Admiralty — all eight books](https://pbrau014.github.io/dwbot3-downloads/films/)**
+<p align="center">
+  <a href="https://pbrau014.github.io/dwbot3-downloads/films/"><img src="./docs/films/marquee.svg" width="100%" alt="Watch The Admiralty, all eight books in one film"></a>
+</p>
+
+<h1 align="center"><a href="https://pbrau014.github.io/dwbot3-downloads/films/">The Admiralty · Round Three</a></h1>
+
+<p align="center">
+  <b>Eight books &nbsp; · &nbsp; 77 story chapters &nbsp; · &nbsp; English captions &nbsp; · &nbsp; Full HD download</b><br>
+  <a href="https://pbrau014.github.io/dwbot3-downloads/films/">▶ Watch the complete film · 8:42:59</a> &nbsp; • &nbsp;
+  <a href="https://pbrau014.github.io/dwbot3-downloads/films/?film=complete&amp;start=credits#watch">Jump to the dance credits</a> &nbsp; • &nbsp;
+  <a href="https://pbrau014.github.io/dwbot3-downloads/films/#books">Browse the eight books</a><br>
+  <a href="https://pbrau014.github.io/dwbot3-downloads/films/#downloads">Download films and captions</a> &nbsp; • &nbsp;
+  <a href="https://github.com/pbrau014/dwbot3-downloads/releases/download/admiralty-round-three-20261230/The-Admiralty-Round-Three-Web.mp4">720p MP4</a> &nbsp; • &nbsp;
+  <a href="https://github.com/pbrau014/dwbot3-downloads/releases/tag/admiralty-round-three-20261230">Full-quality edition on GitHub</a><br>
+  <em>The closing vocal contains explicit language.</em>
+</p>
