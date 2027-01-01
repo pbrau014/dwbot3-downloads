@@ -20,9 +20,11 @@ https://github.com/user-attachments/assets/72dcb798-9a62-4a40-befd-168049b41b8b
 | Join a tournament | Open your invitation in a browser. | [Participant · 0:21](#participant-guide) |
 | Save event profiles on Windows | [Install Participant Reader](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/DWBOT3-Reader-Win11-Setup-0.1.16.exe) | [Participant · 2:34](#participant-guide) |
 | Check a submission after a disconnect | Check your receipt before trying again. | [Participant · 14:15](#participant-guide) |
-| Run a tournament | Choose the [Microsoft Store](https://apps.microsoft.com/store/detail/XPDF7KZ0HWH331) or the [standalone Organizer](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/DWBOT-Setup-0.1.16-x64.exe). | [Organizer · Rosters at 6:07](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/dwbot3-road-to-grand-yolo-part-3.mp4) |
-| Schedule matches | Open **Schedule and Games** in Organizer. | [Organizer · 15:52](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/dwbot3-road-to-grand-yolo-part-3.mp4) |
-| Understand prize shares | Compare a cruiser and a destroyer. | [Outro · 4:59](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/dwbot3-road-to-grand-yolo-part-4.mp4) |
+| Set up a tournament roster | Choose the [Microsoft Store](https://apps.microsoft.com/store/detail/XPDF7KZ0HWH331) or the [standalone Organizer](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/DWBOT-Setup-0.1.16-x64.exe). | [Organizer MP4 · 6:07](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/dwbot3-road-to-grand-yolo-part-3.mp4) |
+| Schedule matches | Open **Schedule and Games** in Organizer. | [Organizer MP4 · 15:52](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/dwbot3-road-to-grand-yolo-part-3.mp4) |
+| Understand prize shares | Compare a cruiser and a destroyer. | [Outro MP4 · 4:59](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/dwbot3-road-to-grand-yolo-part-4.mp4) |
+
+For invitation or scoring questions, contact your tournament organizer.
 
 Windows installers require **Windows 11 x64**. For direct downloads, check the Patrick Brault signature and [SHA-256 checksums](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/SHA256SUMS.txt).
 
@@ -30,7 +32,7 @@ Windows installers require **Windows 11 x64**. For direct downloads, check the P
 
 In **DWBot3 Organizer**, open **Documents and references → Organizer Manual**.
 
-[Setup and release notes · 0.1.16](https://github.com/pbrau014/dwbot3-downloads/releases/tag/v0.1.16) · [Support](https://www.linkedin.com/in/patrickjbrault/) · [Privacy](PRIVACY.md) · [License](LICENSE) · [Installer terms](https://github.com/pbrau014/dwbot3-downloads/blob/15d52c859c5ec3eba3c4359a62c098e2a60e4069/LICENSE) · [Third-party notices](COMPONENTS.md)
+[Setup and release notes · 0.1.16](https://github.com/pbrau014/dwbot3-downloads/releases/tag/v0.1.16) · [Privacy](PRIVACY.md) · [License](LICENSE) · [Installer terms](https://github.com/pbrau014/dwbot3-downloads/blob/15d52c859c5ec3eba3c4359a62c098e2a60e4069/LICENSE) · [Third-party notices](COMPONENTS.md)
 
 ---
 
