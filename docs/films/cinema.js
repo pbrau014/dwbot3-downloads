@@ -30,7 +30,7 @@ function play(){
 }
 let lastPoint=0, retried=false, lastGood=0;
 video.addEventListener('timeupdate',()=>{
- if(!video.error&&video.readyState>=2&&!video.seeking){
+ if(!rowanEnd.active()&&!video.error&&video.readyState>=2&&!video.seeking){
   lastPoint=video.currentTime;
   if(retried&&lastPoint>lastGood+5)retried=false
  }
@@ -45,6 +45,7 @@ start.onclick=()=>video.error?resume():play();
 video.addEventListener('playing',()=>{warn('');start.hidden=true});
 video.addEventListener('error',()=>{
  if(!video.getAttribute('src')||!video.error)return;
+ if(rowanEnd.failure())return;
  if(!retried&&lastPoint>0&&video.error.code===2){resume();return}
  start.hidden=false;start.textContent='▶  Retry playback';
  warn('The stream was interrupted. Retry from your last position or download this film below.')
@@ -61,6 +62,7 @@ jump.append(new Option('Dance credits','credits'));
 jump.onchange=()=>seek(jump.value==='credits'?'credits':Number(jump.value));
 let pending=0;
 function seek(j){
+ if(rowanEnd.active()){select(selected,true,j);return}
  const credits=j==='credits'&&selected===0;
  const point=credits?{at:edition.creditsAt}:films[selected].toc[j];
  if(!point)return;
@@ -72,6 +74,7 @@ function seek(j){
 video.addEventListener('loadedmetadata',()=>{if(pending>0&&Math.abs(video.currentTime-pending)>.02)video.currentTime=pending});
 video.addEventListener('seeked',()=>{pending=0;highlight()});
 function highlight(){
+ if(rowanEnd.active())return;
  const toc=films[selected].toc;let idx=0;
  while(idx+1<toc.length && toc[idx+1].at<=video.currentTime+.001)idx++;
  if(selected===0)jump.value=video.currentTime>=edition.creditsAt-.001?'credits':String(stops.filter(o=>o.j<=idx).at(-1).j);
@@ -96,6 +99,7 @@ function select(i,fromClick=false,j=0){
  jump.parentElement.hidden=i!==0;
  showingCredits=i===0&&credits;$('#credits').hidden=i!==0;
  if(i<0||i>8)return;
+ rowanEnd.reset();
  const f=films[i];selected=i;cur=-1;video.pause();warn('');
  video.replaceChildren();video.poster='cover-'+i+'.jpg'+'?v='+edition.edition;
  video.src=root+f.base+'.mp4';video.setAttribute('aria-label',title(i));
@@ -184,5 +188,64 @@ files.onchange=async()=>{
 };
 function fromUrl(){const qs=new URL(location.href).searchParams,id=Math.max(0,names.indexOf(qs.get('film')));const s=qs.get('start');const j=id===0&&s==='credits'?'credits':Math.max(0,Number(s||1)-1);if(id!==selected||j!==cur||showingCredits)select(id,false,j)}
 let pageKey=location.search;window.addEventListener('popstate',()=>{if(pageKey!==location.search){pageKey=location.search;fromUrl()}});
+// One native player. The new picture begins at the end of the original five-second silent hold.
+// Fetch only near the end. Switch on black before the title, leaving every released MP4 intact.
+const rowanEnd=(()=>{
+ const length=12.5, url=new URL('rowan-wood.mp4',location.href).href
+ let playing=false,failed=false,blobURL='',loading=false,oldTime=0,seekTo=0,finished=false
+ function prefetch(){
+  if(blobURL||loading)return
+  loading=true
+  fetch(url,{credentials:'omit'}).then(async r=>{
+   if(!r.ok)throw Error('Ending fetch')
+   const b=await r.blob()
+   if(b.size!==7865199)throw Error('Short ending')
+   blobURL=URL.createObjectURL(b)
+  }).catch(()=>{loading=false})
+ }
+ const sdh='WEBVTT\n\n00:00:02.000 --> 00:00:07.750\n[Laughter echoes]\n\n00:00:07.900 --> 00:00:09.450\n[Running footsteps. Rowan yells.]\n\n00:00:09.500 --> 00:00:10.950\n[A kick cuts off the laughter. A whistle recedes.]\n\n00:00:11.000 --> 00:00:12.458\n[Explosion]\n'
+ const captionURL=URL.createObjectURL(new Blob([sdh],{type:'text/vtt'}))
+ const silentURL=URL.createObjectURL(new Blob(['WEBVTT\n\n'],{type:'text/vtt'}))
+ function reset(){playing=false;finished=false;failed=false;seekTo=0;video.removeAttribute('data-epilogue')}
+ function enter(){
+  if(playing||failed||!(selected===0||selected===8)||video.error||!Number.isFinite(video.duration)||video.duration<length+1||video.seeking||video.ended)return
+  const left=video.duration-video.currentTime
+  if(left<90)prefetch()
+  if(left>length||left<.005||video.readyState<1)return
+  const wasPlaying=!video.paused,rate=video.playbackRate,captions=cc.value
+  oldTime=video.duration-length
+  seekTo=Math.max(0,length-left)
+  pending=0;playing=true;finished=false
+  video.pause();video.removeAttribute('poster');video.dataset.epilogue='rowan'
+  video.src=blobURL||url
+  tracks.forEach((tr,i)=>{tr.src=i===1?captionURL:silentURL})
+  cc.value=captions;applyCC()
+  video.load();if(seekTo>.04)video.currentTime=seekTo
+  video.defaultPlaybackRate=video.playbackRate=rate
+  if(wasPlaying)play()
+ }
+ function failure(){
+  if(!playing)return false
+  const i=selected,t=oldTime+Math.max(seekTo,video.currentTime||0)
+  select(i,false,films[i].toc.length-1);failed=true;pending=t;video.currentTime=t;play()
+  return true
+ }
+ video.addEventListener('timeupdate',enter)
+ video.addEventListener('seeked',enter)
+ video.addEventListener('playing',enter)
+ video.addEventListener('loadedmetadata',()=>{
+  if(playing&&seekTo>.04&&Math.abs(video.currentTime-seekTo)>.09)video.currentTime=seekTo
+ })
+ video.addEventListener('ended',()=>{if(playing)finished=true})
+ video.addEventListener('play',()=>{
+  if(playing&&finished){
+   if(video.currentTime<.1) {select(selected,false,0);play()}
+   else finished=false
+  }
+ })
+ return {active:()=>playing,reset,failure}
+})()
+
+
 video.ontimeupdate=highlight;fromUrl();
 
