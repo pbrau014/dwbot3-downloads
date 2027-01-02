@@ -4,7 +4,7 @@ Run a World of Warships tournament, join a match or follow the standings.
 
 ## Participant Guide
 
-https://github.com/user-attachments/assets/72dcb798-9a62-4a40-befd-168049b41b8b
+[Participant Guide · 20:23 (MP4)](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/dwbot3-road-to-grand-yolo-part-2.mp4) · [English captions](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/dwbot3-road-to-grand-yolo-part-2.srt)
 
 **Download MP4** · [Intro · 7:16](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/dwbot3-road-to-grand-yolo-part-1.mp4) · [Participant · 20:23](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/dwbot3-road-to-grand-yolo-part-2.mp4) · [Organizer · 55:36](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/dwbot3-road-to-grand-yolo-part-3.mp4) · [Outro · 19:54](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/dwbot3-road-to-grand-yolo-part-4.mp4)
 
