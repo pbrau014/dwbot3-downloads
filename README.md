@@ -8,7 +8,7 @@ https://github.com/user-attachments/assets/72dcb798-9a62-4a40-befd-168049b41b8b
 
 **Download MP4** · [Intro · 7:16](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/dwbot3-road-to-grand-yolo-part-1.mp4) · [Participant · 20:23](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/dwbot3-road-to-grand-yolo-part-2.mp4) · [Organizer · 55:36](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/dwbot3-road-to-grand-yolo-part-3.mp4) · [Outro · 19:54](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/dwbot3-road-to-grand-yolo-part-4.mp4)
 
-**Manuals** · [Participant Manual (PDF)](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/DWBOT_Participant_Manual.pdf) · [Organizer Manual (in the app)](#organizer-manual)
+**Manuals** · [Participant Manual (PDF)](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/DWBOT_Participant_Manual.pdf) · [Organizer Manual (PDF)](./docs/manuals/DWBOT_Admin_Manual.pdf)
 
 **English captions (SRT)** · [Intro](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/dwbot3-road-to-grand-yolo-part-1.srt) · [Participant](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/dwbot3-road-to-grand-yolo-part-2.srt) · [Organizer](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/dwbot3-road-to-grand-yolo-part-3.srt) · [Outro](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/dwbot3-road-to-grand-yolo-part-4.srt)
 
@@ -36,7 +36,7 @@ Windows installers require **Windows 11 x64**. For direct downloads, check the P
 
 ### Organizer Manual
 
-In **DWBot3 Organizer**, open **Documents and references → Organizer Manual**.
+[Read the Organizer Manual (PDF)](./docs/manuals/DWBOT_Admin_Manual.pdf). In **DWBot3 Organizer**, open **Documents and references → Organizer Manual**.
 
 [Setup and release notes · 0.1.16](https://github.com/pbrau014/dwbot3-downloads/releases/tag/v0.1.16) · [Privacy](PRIVACY.md) · [License](LICENSE) · [Installer terms](https://github.com/pbrau014/dwbot3-downloads/blob/15d52c859c5ec3eba3c4359a62c098e2a60e4069/LICENSE) · [Third-party notices](COMPONENTS.md)
 
