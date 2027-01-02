@@ -12,6 +12,12 @@ https://github.com/user-attachments/assets/72dcb798-9a62-4a40-befd-168049b41b8b
 
 **English captions (SRT)** · [Intro](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/dwbot3-road-to-grand-yolo-part-1.srt) · [Participant](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/dwbot3-road-to-grand-yolo-part-2.srt) · [Organizer](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/dwbot3-road-to-grand-yolo-part-3.srt) · [Outro](https://github.com/pbrau014/dwbot3-downloads/releases/download/v0.1.16/dwbot3-road-to-grand-yolo-part-4.srt)
 
+## Clan Battle reporting (optional)
+
+[Download WoWS Replay Lab for Clan Battle reporting](https://github.com/pbrau014/dwbot3-downloads/raw/06c37be7166ce45b20595a05407a8e820c4f3413/accountability.zip) (ZIP). This separate tool is not included with DWBot3. It requires Python 3.9 or later and a local World of Warships PC installation.
+
+After Clan Battles, extract the ZIP, run `Run-WoWS-Replay-Lab.cmd`, choose **Analyze** and select how many recent battles to include. The tool automatically creates a searchable PDF in the **WoWS-Replay-Reports** folder on your desktop. Share the PDF with your clan for review. The tool does not upload your battle data.
+
 ## Choose how to take part
 
 | I want to… | Open or install | Video · start time |
